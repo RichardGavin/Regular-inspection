@@ -33,5 +33,15 @@
     "quota": 3725.0,
     "used": 0.0,
     "timestamp": 1775307983.2792518
+  },
+  "AnyRouter 主账号_cookies": {
+    "quota": 5303.54,
+    "used": 2343.86,
+    "timestamp": 1795930348.687117
+  },
+  "AnyRouter 副账号_cookies": {
+    "quota": 2619.92,
+    "used": 2305.19,
+    "timestamp": 1795930403.5329404
   }
 }
